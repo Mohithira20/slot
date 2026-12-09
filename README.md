@@ -1,4 +1,4 @@
-# Ex02 Time Table
+# Ex04 Time Table
 ## Date:1/12/2026
 
 ## AIM
@@ -37,7 +37,7 @@ Execute the program using runserver command.
     <center>
         <img src="slot/logo.png" width="500px">
     </center>
-    <h3 align="center">SLOT TIME TABLE - STUDENT NAME ( ROLL NO.26018353 )</h3>
+    <h3 align="center">SLOT TIME TABLE - STUDENT NAME Mohithira B J( ROLL NO.26000321 )</h3>
     <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
         <tr>
             <th bgcolor="yellow">Day</th>
@@ -119,8 +119,6 @@ Execute the program using runserver command.
 ```
 
 ## OUTPUT
-<img width="1895" height="925" alt="Screenshot 2026-11-30 181648" src="https://github.com/user-attachments/assets/cbd92521-649f-424d-8583-104206d03017" />
-
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
